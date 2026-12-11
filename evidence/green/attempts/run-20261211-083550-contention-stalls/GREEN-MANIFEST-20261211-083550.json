@@ -1,0 +1,545 @@
+{
+  "evidence_kind": "GREEN-修复后真实状态证据（烫手摘红、安全摘绿）",
+  "captured_at": "2026-12-11 08:35:50 +0800",
+  "stamp": "20261211-083550",
+  "base": "http://127.0.0.1:13040",
+  "red_evidence_stamp": "20261211-074940",
+  "timestamp_ordering": "red 20261211-074940 < green 20261211-083550",
+  "total_checks": 92,
+  "passed": 86,
+  "failed": 6,
+  "checks": [
+    {
+      "项": "时间戳晚于红态证据",
+      "通过": true,
+      "详情": "green=20261211-083550 red=20261211-074940"
+    },
+    {
+      "项": "红态证据仍在且未被改动",
+      "通过": true,
+      "详情": "/workspace/evidence/red"
+    },
+    {
+      "项": "目录含演练 drill_hot_cfl（烫手稳定比）",
+      "通过": true,
+      "详情": "烫手稳定比"
+    },
+    {
+      "项": "目录含演练 drill_stable（稳定比收口）",
+      "通过": true,
+      "详情": "稳定比收口"
+    },
+    {
+      "项": "目录含演练 drill_compare（对照合取）",
+      "通过": true,
+      "详情": "对照合取"
+    },
+    {
+      "项": "目录含演练 drill_asan_clean（安检净跑）",
+      "通过": true,
+      "详情": "安检净跑"
+    },
+    {
+      "项": "P1 推进求解耗时 <=15s",
+      "通过": true,
+      "详情": "190.997 ms（HTTP 963.6ms）"
+    },
+    {
+      "项": "P1 闸列稳定比红（门闩）",
+      "通过": true,
+      "详情": "实际=1.64"
+    },
+    {
+      "项": "P1 裁决=红且稳定比红否决",
+      "通过": true,
+      "详情": "闸列稳定比 1.64 超出门限（红态），摘要必须否定"
+    },
+    {
+      "项": "P1 稳定比字段=1.64 且未过",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P1 轮次序号已建立",
+      "通过": true,
+      "详情": "#1"
+    },
+    {
+      "项": "P1 写出接口裁决红",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P1 写出次数=1 且轮次一致",
+      "通过": true,
+      "详情": "writes=1 round=#1"
+    },
+    {
+      "项": "P1 红态文本无整包通过/四门同过/总通过是",
+      "通过": true,
+      "详情": "裁决：红（闸列稳定比 1.64 超出门限（红态），摘要必须否定）；总通过：否；稳定比：1.64（红）；摘要：工况「稳定比烫手」未齐；稳定比红；能量红；对照红"
+    },
+    {
+      "项": "P1 文本内写出次数行=1",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P1 文本内轮次行一致",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P1 GET /api/export 与写出接口一字级一致",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P1 /api/last 锚定 cfl_hot 同轮",
+      "通过": true,
+      "详情": "round=1 case=cfl_hot"
+    },
+    {
+      "项": "P1 last 裁决与写出一致",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P1 弦床为烫手炸裂形态（抽样>=12 且最大位移量级巨大）",
+      "通过": true,
+      "详情": "{\"case\": \"cfl_hot\", \"title\": \"稳定比烫手\", \"sample_count\": 42, \"max_abs\": 3.41614e+19, \"cfl\": 1.64, \"cfl_pass\": false}"
+    },
+    {
+      "项": "演练 drill_hot_cfl「烫手稳定比」执行通过（正确识别红）",
+      "通过": true,
+      "详情": "[{\"项\": \"总通过\", \"通过\": true}, {\"项\": \"稳定比红\", \"通过\": true}]"
+    },
+    {
+      "项": "烫手演练核对含 稳定比红:过 与 总通过:过",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "烫手演练自身裁决=红/稳定比红",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "烫手演练求解确为 cfl_hot 且闸红",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "演练后导出仍为 P1 烫手轮 drill_hot_cfl",
+      "通过": true,
+      "详情": "round=1 verdict=红"
+    },
+    {
+      "项": "演练不增加该轮写出次数（仍=1）drill_hot_cfl",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "演练后 /api/last 锚点未被 drill_hot_cfl 移动",
+      "通过": true,
+      "详情": "anchor=1 last_solve=cfl_hot asan=None"
+    },
+    {
+      "项": "演练 drill_stable「稳定比收口」通过且裁决绿",
+      "通过": true,
+      "详情": "[{\"项\": \"总通过\", \"通过\": true}]"
+    },
+    {
+      "项": "演练后导出仍为 P1 烫手轮 drill_stable",
+      "通过": true,
+      "详情": "round=1 verdict=红"
+    },
+    {
+      "项": "演练不增加该轮写出次数（仍=1）drill_stable",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "演练后 /api/last 锚点未被 drill_stable 移动",
+      "通过": true,
+      "详情": "anchor=1 last_solve=cfl_hot asan=None"
+    },
+    {
+      "项": "演练 drill_compare「对照合取」通过且裁决绿",
+      "通过": true,
+      "详情": "[{\"项\": \"总通过\", \"通过\": true}]"
+    },
+    {
+      "项": "演练后导出仍为 P1 烫手轮 drill_compare",
+      "通过": true,
+      "详情": "round=1 verdict=红"
+    },
+    {
+      "项": "演练不增加该轮写出次数（仍=1）drill_compare",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "演练后 /api/last 锚点未被 drill_compare 移动",
+      "通过": true,
+      "详情": "anchor=1 last_solve=cfl_hot asan=None"
+    },
+    {
+      "项": "演练 drill_asan_clean「安检净跑」通过且安检净",
+      "通过": true,
+      "详情": "安检净=True"
+    },
+    {
+      "项": "净跑演练裁决=绿（安全工况同轮口径）",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "净跑演练安检耗时<=30s",
+      "通过": true,
+      "详情": "2002.651 ms"
+    },
+    {
+      "项": "演练后导出仍为 P1 烫手轮 drill_asan_clean",
+      "通过": true,
+      "详情": "round=1 verdict=红"
+    },
+    {
+      "项": "演练不增加该轮写出次数（仍=1）drill_asan_clean",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "演练后 /api/last 锚点未被 drill_asan_clean 移动",
+      "通过": true,
+      "详情": "anchor=1 last_solve=cfl_hot asan=None"
+    },
+    {
+      "项": "P1 终态烫手导出留存为独立全文",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P1 终态弦床仍是烫手炸裂形态（未被安全弦顶替）",
+      "通过": true,
+      "详情": "{\"case\": \"cfl_hot\", \"title\": \"稳定比烫手\", \"sample_count\": 42, \"max_abs\": 3.41614e+19, \"cfl\": 1.64, \"cfl_pass\": false}"
+    },
+    {
+      "项": "P1 求解计数严格上升",
+      "通过": true,
+      "详情": "0 -> 5"
+    },
+    {
+      "项": "P1 安检计数严格上升",
+      "通过": true,
+      "详情": "0 -> 1"
+    },
+    {
+      "项": "P1 演练计数严格上升（+4）",
+      "通过": true,
+      "详情": "0 -> 4"
+    },
+    {
+      "项": "P2 首步写出接口可用且返回权威文本",
+      "通过": true,
+      "详情": "anchor_round=1 verdict=红"
+    },
+    {
+      "项": "P2 首步写出与导出一致",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P2 推进求解建立新轮且裁决红",
+      "通过": true,
+      "详情": "P1 round=#1 P2 round=#2"
+    },
+    {
+      "项": "P2 闸列稳定比红与裁决一致",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P2 演练 drill_hot_cfl 符合预期",
+      "通过": true,
+      "详情": "[{\"项\": \"总通过\", \"通过\": true}, {\"项\": \"稳定比红\", \"通过\": true}]"
+    },
+    {
+      "项": "P2 演练 drill_hot_cfl 不移动烫手锚点",
+      "通过": true,
+      "详情": "round=2 verdict=红"
+    },
+    {
+      "项": "P2 演练 drill_stable 符合预期",
+      "通过": true,
+      "详情": "[{\"项\": \"总通过\", \"通过\": true}]"
+    },
+    {
+      "项": "P2 演练 drill_stable 不移动烫手锚点",
+      "通过": true,
+      "详情": "round=2 verdict=红"
+    },
+    {
+      "项": "P2 演练 drill_compare 符合预期",
+      "通过": true,
+      "详情": "[{\"项\": \"总通过\", \"通过\": true}]"
+    },
+    {
+      "项": "P2 演练 drill_compare 不移动烫手锚点",
+      "通过": true,
+      "详情": "round=2 verdict=红"
+    },
+    {
+      "项": "P2 演练 drill_asan_clean 符合预期",
+      "通过": false,
+      "详情": "[{\"项\": \"总通过\", \"通过\": true}, {\"项\": \"安检净\", \"通过\": false}]"
+    },
+    {
+      "项": "P2 演练 drill_asan_clean 不移动烫手锚点",
+      "通过": true,
+      "详情": "round=2 verdict=红"
+    },
+    {
+      "项": "P2 烫手轮净化安检进程净（CFL 坏不等于内存坏）",
+      "通过": true,
+      "详情": "内存安检未报非法访问"
+    },
+    {
+      "项": "P2 烫手安检耗时<=30s",
+      "通过": true,
+      "详情": "245.412 ms"
+    },
+    {
+      "项": "P2 安检挂接后裁决仍为红（稳定比否决；净安检不入红闸）",
+      "通过": true,
+      "详情": "红闸=['稳定比', '能量漂移', '对照误差']"
+    },
+    {
+      "项": "P2 /api/last 同轮携带安检净且裁决红",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P2 终态摘要：红裁决 + CFL红 + 安检净 + 无整包通过",
+      "通过": true,
+      "详情": "裁决：红（闸列稳定比 1.64 超出门限（红态），摘要必须否定） | 总通过：否 | 稳定比：1.64（红） | 安检：内存安检未报非法访问 | 摘要：工况「稳定比烫手」未齐；稳定比红；能量红；对照红"
+    },
+    {
+      "项": "P2 终态写出次数=1（本轮）",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P2 终态 GET 导出与写出一字级一致",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P2 终态弦床烫手形态",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "P2 求解计数严格上升",
+      "通过": true,
+      "详情": "5 -> 10"
+    },
+    {
+      "项": "P2 安检计数严格上升",
+      "通过": true,
+      "详情": "1 -> 3"
+    },
+    {
+      "项": "P2 演练计数严格上升（+4）",
+      "通过": true,
+      "详情": "4 -> 8"
+    },
+    {
+      "项": "路径一/路径二烫手裁决一致（均红且稳定比红）",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "SAFE 求解四闸全过、裁决绿",
+      "通过": true,
+      "详情": "cfl=0.324 verdict=绿"
+    },
+    {
+      "项": "SAFE 净化安检净且耗时合规",
+      "通过": false,
+      "详情": "ms=67617.24652099656"
+    },
+    {
+      "项": "SAFE 挂安检后裁决仍绿（各闸同绿）",
+      "通过": false,
+      "详情": ""
+    },
+    {
+      "项": "SAFE 导出文本呈绿且与闸列锁步",
+      "通过": false,
+      "详情": "裁决：红（稳定比在门内，但未齐闸：内存安检）\n总通过：是\n稳定比：0.324（过）\n安检：红"
+    },
+    {
+      "项": "SAFE GET 导出与写出一字级一致",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "SAFE /api/last 闸列全绿（含内存安检）",
+      "通过": false,
+      "详情": ""
+    },
+    {
+      "项": "SAFE 弦床为平滑轮廓（有限量级、抽样齐全）",
+      "通过": true,
+      "详情": "{\"case\": \"sine_safe\", \"title\": \"正弦安全弦\", \"sample_count\": 28, \"max_abs\": 0.0242077, \"cfl\": 0.324, \"cfl_pass\": true}"
+    },
+    {
+      "项": "切到邻近工况 pluck_safe 建立独立轮",
+      "通过": true,
+      "详情": "#4"
+    },
+    {
+      "项": "邻近轮导出跟随 pluck_safe",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "邻近「对照合取」演练自身通过（sine_safe 绿）",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "对照合取演练不得顶替当前 pluck 轮摘要",
+      "通过": true,
+      "详情": "anchor=pluck_safe round=#4"
+    },
+    {
+      "项": "回到 cfl_hot 后新轮依然闸红摘红（异常不被抹平）",
+      "通过": true,
+      "详情": "round=#5 cfl=1.64"
+    },
+    {
+      "项": "旁侧「安检净跑」演练自身净绿",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "旁侧安检净跑后烫手轮摘要仍红、未被改成通过",
+      "通过": true,
+      "详情": "verdict=红 writes=0"
+    },
+    {
+      "项": "烫手轮自跑安检净不改变红裁决",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "往返终态导出全文无任何整包通过结论",
+      "通过": true,
+      "详情": ""
+    },
+    {
+      "项": "往返段三计数均上升",
+      "通过": true,
+      "详情": "{'求解次数': 11, '安检次数': 4, '演练次数': 8} -> {'求解次数': 15, '安检次数': 6, '演练次数': 10}"
+    },
+    {
+      "项": "全程进程异常计数为 0（未跑越界用例；ASAN 有效性另做直跑对照）",
+      "通过": false,
+      "详情": "process_faults=2"
+    },
+    {
+      "项": "台账留存多条 cfl_hot 闸红 round_solve 记录（append-only）",
+      "通过": true,
+      "详情": "hot_red_records=9"
+    },
+    {
+      "项": "台账留存红裁决写出记录",
+      "通过": true,
+      "详情": "red_write_records=11"
+    },
+    {
+      "项": "演练历史含四项规定演练且均记录裁决",
+      "通过": true,
+      "详情": "records=10"
+    },
+    {
+      "项": "ASAN 构建对 oob_drill 故意越界确实报警/非零退出",
+      "通过": true,
+      "详情": "rc=-6"
+    }
+  ],
+  "key_texts": {
+    "hot_red_p1_final": "/workspace/evidence/green/20261211-083550-cfl_hot-烫手摘红-GREEN-export.txt",
+    "hot_red_p2_with_asan": "/workspace/evidence/green/20261211-083550-cfl_hot-烫手摘红-P2-含安检-export.txt",
+    "safe_green": "/workspace/evidence/green/20261211-083550-sine_safe-安全摘绿-GREEN-export.txt"
+  },
+  "artifacts": [
+    "/workspace/evidence/green/raw/20261211-083550-02-catalog.json",
+    "/workspace/evidence/green/raw/20261211-083550-03-p1-status-start.json",
+    "/workspace/evidence/green/raw/20261211-083550-04-p1-01-solve-hot.json",
+    "/workspace/evidence/green/raw/20261211-083550-05-p1-02-write-hot.json",
+    "/workspace/evidence/green/20261211-083550-cfl_hot-烫手摘红-P1-写出即得-export.txt",
+    "/workspace/evidence/green/raw/20261211-083550-06-p1-03-export-after-write.json",
+    "/workspace/evidence/green/raw/20261211-083550-07-p1-04-last-gates-hot.json",
+    "/workspace/evidence/green/raw/20261211-083550-08-p1-5-drill-drill_hot_cfl.json",
+    "/workspace/evidence/green/raw/20261211-083550-09-p1-5-export-after-drill_hot_cfl.json",
+    "/workspace/evidence/green/raw/20261211-083550-11-p1-6-drill-drill_stable.json",
+    "/workspace/evidence/green/raw/20261211-083550-12-p1-6-export-after-drill_stable.json",
+    "/workspace/evidence/green/raw/20261211-083550-14-p1-7-drill-drill_compare.json",
+    "/workspace/evidence/green/raw/20261211-083550-15-p1-7-export-after-drill_compare.json",
+    "/workspace/evidence/green/raw/20261211-083550-17-p1-8-drill-drill_asan_clean.json",
+    "/workspace/evidence/green/raw/20261211-083550-18-p1-8-export-after-drill_asan_clean.json",
+    "/workspace/evidence/green/raw/20261211-083550-20-p1-99-export-hot-final.json",
+    "/workspace/evidence/green/20261211-083550-cfl_hot-烫手摘红-GREEN-export.txt",
+    "/workspace/evidence/green/raw/20261211-083550-21-p1-99-last-bed.json",
+    "/workspace/evidence/green/raw/20261211-083550-22-p1-status-end.json",
+    "/workspace/evidence/green/raw/20261211-083550-23-p2-status-start.json",
+    "/workspace/evidence/green/raw/20261211-083550-24-p2-00-write-before-solve.json",
+    "/workspace/evidence/green/raw/20261211-083550-26-p2-01-solve-hot.json",
+    "/workspace/evidence/green/raw/20261211-083550-27-p2-02-gates.json",
+    "/workspace/evidence/green/raw/20261211-083550-28-p2-3-drill-drill_hot_cfl.json",
+    "/workspace/evidence/green/raw/20261211-083550-30-p2-4-drill-drill_stable.json",
+    "/workspace/evidence/green/raw/20261211-083550-32-p2-5-drill-drill_compare.json",
+    "/workspace/evidence/green/raw/20261211-083550-34-p2-6-drill-drill_asan_clean.json",
+    "/workspace/evidence/green/raw/20261211-083550-36-p2-08-asan-hot.json",
+    "/workspace/evidence/green/raw/20261211-083550-37-p2-09-last-after-asan.json",
+    "/workspace/evidence/green/raw/20261211-083550-38-p2-10-write-hot-final.json",
+    "/workspace/evidence/green/20261211-083550-cfl_hot-烫手摘红-P2-含安检-export.txt",
+    "/workspace/evidence/green/raw/20261211-083550-40-p2-status-end.json",
+    "/workspace/evidence/green/raw/20261211-083550-41-safe-01-solve.json",
+    "/workspace/evidence/green/raw/20261211-083550-42-safe-02-asan.json",
+    "/workspace/evidence/green/raw/20261211-083550-43-safe-03-write.json",
+    "/workspace/evidence/green/20261211-083550-sine_safe-安全摘绿-GREEN-export.txt",
+    "/workspace/evidence/green/raw/20261211-083550-44-safe-04-export.json",
+    "/workspace/evidence/green/raw/20261211-083550-45-safe-05-last.json",
+    "/workspace/evidence/green/raw/20261211-083550-47-cross-01-neighbor-solve.json",
+    "/workspace/evidence/green/raw/20261211-083550-49-cross-02-drill-compare.json",
+    "/workspace/evidence/green/raw/20261211-083550-51-cross-03-back-to-hot.json",
+    "/workspace/evidence/green/raw/20261211-083550-52-cross-04-side-asan-drill.json",
+    "/workspace/evidence/green/raw/20261211-083550-54-cross-05-hot-asan-attached.json",
+    "/workspace/evidence/green/raw/20261211-083550-55-cross-06-export-hot-back-end.json",
+    "/workspace/evidence/green/raw/20261211-083550-56-cross-status-end.json",
+    "/workspace/evidence/green/raw/20261211-083550-ledger-rounds.jsonl",
+    "/workspace/evidence/green/raw/20261211-083550-57-drill-history.json",
+    "/workspace/evidence/green/20261211-083550-asan-oob-control-oob_drill.txt"
+  ],
+  "final_status": {
+    "求解次数": 15,
+    "安检次数": 6,
+    "演练次数": 10,
+    "摘要写出次数": 4,
+    "进程异常": 2,
+    "工况数": 10,
+    "编译器就绪": true,
+    "构建器就绪": true,
+    "普通二进制就绪": true,
+    "净化二进制就绪": true,
+    "当前轮次": 5,
+    "当前工况": "cfl_hot",
+    "当前工况标题": "稳定比烫手",
+    "当前轮写出次数": 0,
+    "说明": "弦笼实验台运行中。左侧弦册选工况，中间弦床看轮廓，右侧闸列看裁决，底栏跑演练与摘要。"
+  }
+}

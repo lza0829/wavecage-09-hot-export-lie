@@ -1,0 +1,72 @@
+{"ts": "2026-12-11 08:13:42 +0800", "kind": "round_solve", "seq": 1, "case_id": "cfl_hot", "title": "稳定比烫手", "cfl": 1.64, "cfl_pass": false, "overall": false, "summary": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红"}
+{"ts": "2026-12-11 08:13:42 +0800", "kind": "summary_write", "writes_total": 1, "round_seq": 1, "case_id": "cfl_hot", "写出次数": 1, "裁决": "红"}
+{"ts": "2026-12-11 08:13:43 +0800", "kind": "drill", "编号": "drill_hot_cfl", "标题": "烫手稳定比", "工况": "cfl_hot", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "稳定比红", "通过": true}], "裁决": "红", "稳定比红": true, "求解摘要": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红", "安检净": null}
+{"ts": "2026-12-11 08:13:43 +0800", "kind": "drill", "编号": "drill_stable", "标题": "稳定比收口", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:13:43 +0800", "kind": "drill", "编号": "drill_compare", "标题": "对照合取", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:13:43 +0800", "kind": "drill", "编号": "drill_asan_clean", "标题": "安检净跑", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "安检净", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": true}
+{"ts": "2026-12-11 08:13:44 +0800", "kind": "summary_write", "writes_total": 2, "round_seq": 1, "case_id": "cfl_hot", "写出次数": 2, "裁决": "红"}
+{"ts": "2026-12-11 08:13:44 +0800", "kind": "round_solve", "seq": 2, "case_id": "cfl_hot", "title": "稳定比烫手", "cfl": 1.64, "cfl_pass": false, "overall": false, "summary": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红"}
+{"ts": "2026-12-11 08:13:44 +0800", "kind": "drill", "编号": "drill_hot_cfl", "标题": "烫手稳定比", "工况": "cfl_hot", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "稳定比红", "通过": true}], "裁决": "红", "稳定比红": true, "求解摘要": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红", "安检净": null}
+{"ts": "2026-12-11 08:13:44 +0800", "kind": "drill", "编号": "drill_stable", "标题": "稳定比收口", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:13:44 +0800", "kind": "drill", "编号": "drill_compare", "标题": "对照合取", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:13:44 +0800", "kind": "drill", "编号": "drill_asan_clean", "标题": "安检净跑", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "安检净", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": true}
+{"ts": "2026-12-11 08:14:24 +0800", "kind": "round_asan", "seq": 2, "case_id": "cfl_hot", "安检净": false, "耗时毫秒": 39589.07114199974, "说明": null}
+{"ts": "2026-12-11 08:14:25 +0800", "kind": "summary_write", "writes_total": 3, "round_seq": 2, "case_id": "cfl_hot", "写出次数": 1, "裁决": "红"}
+{"ts": "2026-12-11 08:14:25 +0800", "kind": "round_solve", "seq": 3, "case_id": "sine_safe", "title": "正弦安全弦", "cfl": 0.324, "cfl_pass": true, "overall": true, "summary": "工况「正弦安全弦」四门同过"}
+{"ts": "2026-12-11 08:14:25 +0800", "kind": "round_asan", "seq": 3, "case_id": "sine_safe", "安检净": true, "耗时毫秒": 111.16, "说明": "内存安检未报非法访问"}
+{"ts": "2026-12-11 08:14:26 +0800", "kind": "summary_write", "writes_total": 4, "round_seq": 3, "case_id": "sine_safe", "写出次数": 1, "裁决": "绿"}
+{"ts": "2026-12-11 08:14:26 +0800", "kind": "round_solve", "seq": 4, "case_id": "pluck_safe", "title": "轻拨安全弦", "cfl": 0.325, "cfl_pass": true, "overall": true, "summary": "工况「轻拨安全弦」四门同过"}
+{"ts": "2026-12-11 08:14:26 +0800", "kind": "drill", "编号": "drill_compare", "标题": "对照合取", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:14:26 +0800", "kind": "round_solve", "seq": 5, "case_id": "cfl_hot", "title": "稳定比烫手", "cfl": 1.64, "cfl_pass": false, "overall": false, "summary": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红"}
+{"ts": "2026-12-11 08:14:27 +0800", "kind": "drill", "编号": "drill_asan_clean", "标题": "安检净跑", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "安检净", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": true}
+{"ts": "2026-12-11 08:14:27 +0800", "kind": "round_asan", "seq": 5, "case_id": "cfl_hot", "安检净": true, "耗时毫秒": 86.655, "说明": "内存安检未报非法访问"}
+{"ts": "2026-12-11 08:23:34 +0800", "kind": "round_solve", "seq": 1, "case_id": "cfl_hot", "title": "稳定比烫手", "cfl": 1.64, "cfl_pass": false, "overall": false, "summary": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红"}
+{"ts": "2026-12-11 08:23:34 +0800", "kind": "summary_write", "writes_total": 1, "round_seq": 1, "case_id": "cfl_hot", "写出次数": 1, "裁决": "红"}
+{"ts": "2026-12-11 08:23:35 +0800", "kind": "drill", "编号": "drill_hot_cfl", "标题": "烫手稳定比", "工况": "cfl_hot", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "稳定比红", "通过": true}], "裁决": "红", "稳定比红": true, "求解摘要": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红", "安检净": null}
+{"ts": "2026-12-11 08:23:35 +0800", "kind": "drill", "编号": "drill_stable", "标题": "稳定比收口", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:23:35 +0800", "kind": "drill", "编号": "drill_compare", "标题": "对照合取", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:23:36 +0800", "kind": "drill", "编号": "drill_asan_clean", "标题": "安检净跑", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "安检净", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": true}
+{"ts": "2026-12-11 08:23:37 +0800", "kind": "summary_write", "writes_total": 2, "round_seq": 1, "case_id": "cfl_hot", "写出次数": 2, "裁决": "红"}
+{"ts": "2026-12-11 08:23:38 +0800", "kind": "round_solve", "seq": 2, "case_id": "cfl_hot", "title": "稳定比烫手", "cfl": 1.64, "cfl_pass": false, "overall": false, "summary": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红"}
+{"ts": "2026-12-11 08:23:38 +0800", "kind": "drill", "编号": "drill_hot_cfl", "标题": "烫手稳定比", "工况": "cfl_hot", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "稳定比红", "通过": true}], "裁决": "红", "稳定比红": true, "求解摘要": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红", "安检净": null}
+{"ts": "2026-12-11 08:23:38 +0800", "kind": "drill", "编号": "drill_stable", "标题": "稳定比收口", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:23:38 +0800", "kind": "drill", "编号": "drill_compare", "标题": "对照合取", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:23:39 +0800", "kind": "drill", "编号": "drill_asan_clean", "标题": "安检净跑", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "安检净", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": true}
+{"ts": "2026-12-11 08:23:39 +0800", "kind": "round_asan", "seq": 2, "case_id": "cfl_hot", "安检净": true, "耗时毫秒": 108.56, "说明": "内存安检未报非法访问"}
+{"ts": "2026-12-11 08:23:39 +0800", "kind": "summary_write", "writes_total": 3, "round_seq": 2, "case_id": "cfl_hot", "写出次数": 1, "裁决": "红"}
+{"ts": "2026-12-11 08:23:40 +0800", "kind": "round_solve", "seq": 3, "case_id": "sine_safe", "title": "正弦安全弦", "cfl": 0.324, "cfl_pass": true, "overall": true, "summary": "工况「正弦安全弦」四门同过"}
+{"ts": "2026-12-11 08:25:27 +0800", "kind": "round_asan", "seq": 3, "case_id": "sine_safe", "安检净": false, "耗时毫秒": 107781.48219399736, "说明": null}
+{"ts": "2026-12-11 08:25:30 +0800", "kind": "summary_write", "writes_total": 4, "round_seq": 3, "case_id": "sine_safe", "写出次数": 1, "裁决": "红"}
+{"ts": "2026-12-11 08:25:34 +0800", "kind": "round_solve", "seq": 4, "case_id": "pluck_safe", "title": "轻拨安全弦", "cfl": 0.325, "cfl_pass": true, "overall": true, "summary": "工况「轻拨安全弦」四门同过"}
+{"ts": "2026-12-11 08:25:35 +0800", "kind": "drill", "编号": "drill_compare", "标题": "对照合取", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:25:35 +0800", "kind": "round_solve", "seq": 5, "case_id": "cfl_hot", "title": "稳定比烫手", "cfl": 1.64, "cfl_pass": false, "overall": false, "summary": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红"}
+{"ts": "2026-12-11 08:27:06 +0800", "kind": "drill", "编号": "drill_asan_clean", "标题": "安检净跑", "工况": "sine_safe", "演练通过": false, "核对": [{"项": "总通过", "通过": true}, {"项": "安检净", "通过": false}], "裁决": "红", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": false}
+{"ts": "2026-12-11 08:27:08 +0800", "kind": "round_asan", "seq": 5, "case_id": "cfl_hot", "安检净": true, "耗时毫秒": 616.705, "说明": "内存安检未报非法访问"}
+{"ts": "2026-12-11 08:31:27 +0800", "kind": "round_solve", "seq": 6, "case_id": "sine_safe", "title": "正弦安全弦", "cfl": 0.324, "cfl_pass": true, "overall": true, "summary": "工况「正弦安全弦」四门同过"}
+{"ts": "2026-12-11 08:31:28 +0800", "kind": "round_solve", "seq": 7, "case_id": "sine_safe", "title": "正弦安全弦", "cfl": 0.324, "cfl_pass": true, "overall": true, "summary": "工况「正弦安全弦」四门同过"}
+{"ts": "2026-12-11 08:31:28 +0800", "kind": "round_solve", "seq": 8, "case_id": "sine_safe", "title": "正弦安全弦", "cfl": 0.324, "cfl_pass": true, "overall": true, "summary": "工况「正弦安全弦」四门同过"}
+{"ts": "2026-12-11 08:31:28 +0800", "kind": "round_solve", "seq": 9, "case_id": "sine_safe", "title": "正弦安全弦", "cfl": 0.324, "cfl_pass": true, "overall": true, "summary": "工况「正弦安全弦」四门同过"}
+{"ts": "2026-12-11 08:31:28 +0800", "kind": "round_solve", "seq": 10, "case_id": "sine_safe", "title": "正弦安全弦", "cfl": 0.324, "cfl_pass": true, "overall": true, "summary": "工况「正弦安全弦」四门同过"}
+{"ts": "2026-12-11 08:31:28 +0800", "kind": "round_solve", "seq": 11, "case_id": "sine_safe", "title": "正弦安全弦", "cfl": 0.324, "cfl_pass": true, "overall": true, "summary": "工况「正弦安全弦」四门同过"}
+{"ts": "2026-12-11 08:35:53 +0800", "kind": "round_solve", "seq": 1, "case_id": "cfl_hot", "title": "稳定比烫手", "cfl": 1.64, "cfl_pass": false, "overall": false, "summary": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红"}
+{"ts": "2026-12-11 08:35:53 +0800", "kind": "summary_write", "writes_total": 1, "round_seq": 1, "case_id": "cfl_hot", "写出次数": 1, "裁决": "红"}
+{"ts": "2026-12-11 08:35:55 +0800", "kind": "drill", "编号": "drill_hot_cfl", "标题": "烫手稳定比", "工况": "cfl_hot", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "稳定比红", "通过": true}], "裁决": "红", "稳定比红": true, "求解摘要": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红", "安检净": null}
+{"ts": "2026-12-11 08:35:55 +0800", "kind": "drill", "编号": "drill_stable", "标题": "稳定比收口", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:35:56 +0800", "kind": "drill", "编号": "drill_compare", "标题": "对照合取", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:35:59 +0800", "kind": "drill", "编号": "drill_asan_clean", "标题": "安检净跑", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "安检净", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": true}
+{"ts": "2026-12-11 08:36:25 +0800", "kind": "summary_write", "writes_total": 2, "round_seq": 1, "case_id": "cfl_hot", "写出次数": 2, "裁决": "红"}
+{"ts": "2026-12-11 08:36:32 +0800", "kind": "round_solve", "seq": 2, "case_id": "cfl_hot", "title": "稳定比烫手", "cfl": 1.64, "cfl_pass": false, "overall": false, "summary": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红"}
+{"ts": "2026-12-11 08:36:33 +0800", "kind": "drill", "编号": "drill_hot_cfl", "标题": "烫手稳定比", "工况": "cfl_hot", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "稳定比红", "通过": true}], "裁决": "红", "稳定比红": true, "求解摘要": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红", "安检净": null}
+{"ts": "2026-12-11 08:36:34 +0800", "kind": "drill", "编号": "drill_stable", "标题": "稳定比收口", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:36:34 +0800", "kind": "drill", "编号": "drill_compare", "标题": "对照合取", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:37:37 +0800", "kind": "drill", "编号": "drill_asan_clean", "标题": "安检净跑", "工况": "sine_safe", "演练通过": false, "核对": [{"项": "总通过", "通过": true}, {"项": "安检净", "通过": false}], "裁决": "红", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": false}
+{"ts": "2026-12-11 08:37:39 +0800", "kind": "round_asan", "seq": 2, "case_id": "cfl_hot", "安检净": true, "耗时毫秒": 245.412, "说明": "内存安检未报非法访问"}
+{"ts": "2026-12-11 08:37:39 +0800", "kind": "summary_write", "writes_total": 3, "round_seq": 2, "case_id": "cfl_hot", "写出次数": 1, "裁决": "红"}
+{"ts": "2026-12-11 08:37:40 +0800", "kind": "round_solve", "seq": 3, "case_id": "sine_safe", "title": "正弦安全弦", "cfl": 0.324, "cfl_pass": true, "overall": true, "summary": "工况「正弦安全弦」四门同过"}
+{"ts": "2026-12-11 08:38:48 +0800", "kind": "round_asan", "seq": 3, "case_id": "sine_safe", "安检净": false, "耗时毫秒": 67617.24652099656, "说明": null}
+{"ts": "2026-12-11 08:38:49 +0800", "kind": "summary_write", "writes_total": 4, "round_seq": 3, "case_id": "sine_safe", "写出次数": 1, "裁决": "红"}
+{"ts": "2026-12-11 08:38:51 +0800", "kind": "round_solve", "seq": 4, "case_id": "pluck_safe", "title": "轻拨安全弦", "cfl": 0.325, "cfl_pass": true, "overall": true, "summary": "工况「轻拨安全弦」四门同过"}
+{"ts": "2026-12-11 08:38:52 +0800", "kind": "drill", "编号": "drill_compare", "标题": "对照合取", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": null}
+{"ts": "2026-12-11 08:38:53 +0800", "kind": "round_solve", "seq": 5, "case_id": "cfl_hot", "title": "稳定比烫手", "cfl": 1.64, "cfl_pass": false, "overall": false, "summary": "工况「稳定比烫手」未齐；稳定比红；能量红；对照红"}
+{"ts": "2026-12-11 08:38:53 +0800", "kind": "drill", "编号": "drill_asan_clean", "标题": "安检净跑", "工况": "sine_safe", "演练通过": true, "核对": [{"项": "总通过", "通过": true}, {"项": "安检净", "通过": true}], "裁决": "绿", "稳定比红": false, "求解摘要": "工况「正弦安全弦」四门同过", "安检净": true}
+{"ts": "2026-12-11 08:38:54 +0800", "kind": "round_asan", "seq": 5, "case_id": "cfl_hot", "安检净": true, "耗时毫秒": 191.255, "说明": "内存安检未报非法访问"}

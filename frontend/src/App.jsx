@@ -64,6 +64,7 @@ export default function App() {
   const [last, setLast] = useState(null);
   const [gates, setGates] = useState(null);
   const [exportText, setExportText] = useState("");
+  const [summaryVerdict, setSummaryVerdict] = useState(null);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
   const [drillResult, setDrillResult] = useState(null);
@@ -91,6 +92,7 @@ export default function App() {
     setLast(lt);
     setGates(lt.门闩);
     setExportText(ex.文本 || "");
+    setSummaryVerdict(ex.裁决 || lt.裁决 || null);
   }, []);
 
   useEffect(() => {
@@ -149,7 +151,32 @@ export default function App() {
     }
   };
 
+  const writeSummary = async () => {
+    setBusy(true);
+    setErr("");
+    try {
+      const r = await api("/api/summary/write", {
+        method: "POST",
+        body: JSON.stringify({}),
+      });
+      // 页面底栏逐字采用写出接口返回的权威文本；徽章取同一裁决。
+      setExportText(r.文本 || "");
+      setSummaryVerdict(r.裁决 || null);
+      await refresh();
+    } catch (e) {
+      setErr(String(e.message || e));
+    } finally {
+      setBusy(false);
+    }
+  };
+
   const g = gates || {};
+  const badgeVerdict = summaryVerdict?.结论 || last?.裁决?.结论 || "";
+  const badgeCls =
+    badgeVerdict === "绿" ? "verdict-badge green"
+    : badgeVerdict === "红" ? "verdict-badge red"
+    : "verdict-badge idle";
+  const badgeText = badgeVerdict ? `裁决 · ${badgeVerdict}` : "裁决 · 未启";
   const cflRatio = solve?.稳定比 != null ? Math.min(1, Number(solve.稳定比) / 1.2) : 0;
   const driftRatio =
     solve?.能量漂移 != null ? Math.min(1, 1 - Math.min(1, Number(solve.能量漂移) * 8)) : 0;
@@ -216,10 +243,7 @@ export default function App() {
               type="button"
               className="ghost"
               disabled={busy}
-              onClick={async () => {
-                const ex = await api("/api/export");
-                setExportText(ex.文本 || "");
-              }}
+              onClick={writeSummary}
             >
               写出弦况摘要
             </button>
@@ -320,6 +344,19 @@ export default function App() {
             <>
               <p className="note" style={{ marginTop: "0.5rem" }}>
                 「{drillResult.演练?.标题}」{drillResult.演练通过 ? "通过" : "未过"}
+                {drillResult.裁决?.结论 ? (
+                  <span
+                    className={`drill-verdict ${
+                      drillResult.裁决.结论 === "绿"
+                        ? "green"
+                        : drillResult.裁决.结论 === "红"
+                          ? "red"
+                          : "idle"
+                    }`}
+                  >
+                    本演练口径·{drillResult.裁决.结论}
+                  </span>
+                ) : null}
               </p>
               <ul className="checks">
                 {(drillResult.核对 || []).map((k) => (
@@ -332,7 +369,12 @@ export default function App() {
           ) : null}
         </section>
         <section>
-          <h3>弦况摘要</h3>
+          <h3>
+            弦况摘要
+            <span className={badgeCls} aria-live="polite">
+              {badgeText}
+            </span>
+          </h3>
           <pre>{exportText || "摘要空。求解或写出后显示纯文本行。"}</pre>
         </section>
       </footer>

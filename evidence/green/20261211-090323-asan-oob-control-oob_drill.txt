@@ -1,0 +1,58 @@
+$ wavecage_run --case oob_drill --format kv (ASAN build)
+returncode=-6
+--- stdout ---
+
+--- stderr ---
+=================================================================
+==7760==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x612000000190 at pc 0x5d993bb84a68 bp 0x7ffd8c50af50 sp 0x7ffd8c50af48
+WRITE of size 8 at 0x612000000190 thread T0
+    #0 0x5d993bb84a67 in wavecage::Grid::poison_oob_write() (/workspace/cpp/build-asan/wavecage_run+0x10a67)
+    #1 0x5d993bb8168e in wavecage::run_case(wavecage::CaseSpec const&, double, bool) (/workspace/cpp/build-asan/wavecage_run+0xd68e)
+    #2 0x5d993bb7a7f2 in main (/workspace/cpp/build-asan/wavecage_run+0x67f2)
+    #3 0x7d076c593249  (/lib/x86_64-linux-gnu/libc.so.6+0x27249)
+    #4 0x7d076c593304 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x27304)
+    #5 0x5d993bb79534 in _start (/workspace/cpp/build-asan/wavecage_run+0x5534)
+
+0x612000000190 is located 48 bytes to the left of 272-byte region [0x6120000001c0,0x6120000002d0)
+allocated by thread T0 here:
+    #0 0x7d076cba90ff in operator new(unsigned long) ../../../../libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x5d993bb8512c in std::vector<double, std::allocator<double> >::_M_fill_assign(unsigned long, double const&) (/workspace/cpp/build-asan/wavecage_run+0x1112c)
+    #2 0x5d993bb84c79 in wavecage::Grid::allocate(int, double, wavecage::Boundary) (/workspace/cpp/build-asan/wavecage_run+0x10c79)
+    #3 0x5d993bb80e32 in wavecage::run_case(wavecage::CaseSpec const&, double, bool) (/workspace/cpp/build-asan/wavecage_run+0xce32)
+    #4 0x5d993bb7a7f2 in main (/workspace/cpp/build-asan/wavecage_run+0x67f2)
+    #5 0x7d076c593249  (/lib/x86_64-linux-gnu/libc.so.6+0x27249)
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow (/workspace/cpp/build-asan/wavecage_run+0x10a67) in wavecage::Grid::poison_oob_write()
+Shadow bytes around the buggy address:
+  0x0c247fff7fe0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c247fff7ff0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c247fff8000: fa fa fa fa fa fa fa fa 00 00 00 00 00 00 00 00
+  0x0c247fff8010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c247fff8020: 00 00 00 00 00 00 00 00 00 00 fa fa fa fa fa fa
+=>0x0c247fff8030: fa fa[fa]fa fa fa fa fa 00 00 00 00 00 00 00 00
+  0x0c247fff8040: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c247fff8050: 00 00 00 00 00 00 00 00 00 00 fa fa fa fa fa fa
+  0x0c247fff8060: fa fa fa fa fa fa fa fa 00 00 00 00 00 00 00 00
+  0x0c247fff8070: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c247fff8080: 00 00 00 00 00 00 00 00 00 00 fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==7760==ABORTING
+

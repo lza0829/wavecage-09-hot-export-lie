@@ -1,0 +1,9 @@
+{
+  "line": "「安检净跑」通过本演练口径·绿",
+  "checks": [
+    "总通过:过",
+    "安检净:过"
+  ],
+  "drill_verdict": "本演练口径·绿",
+  "drill_verdict_class": "drill-verdict green"
+}
